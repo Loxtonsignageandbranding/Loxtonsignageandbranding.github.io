@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LOXTON SIGNAGE AND BRANDING | Chromadek Board Signs — Kempton Park & Gauteng</title>
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            brand: {
+              dark: '#0F172A',
+              slate: '#1E293B',
+              amber: '#F59E0B',
+              amberHover: '#D97706',
+              cyan: '#38BDF8',
+              light: '#F8FAFC'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-brand-light text-slate-800 antialiased selection:bg-brand-amber selection:text-brand-dark flex flex-col min-h-screen">
+
+  <!-- ===================================================================== -->
+  <!-- SOCIAL / CAMPAIGN UTM TRACKING BANNER                                   -->
+  <!-- ===================================================================== -->
+  <div id="utm-welcome-bar" class="hidden bg-slate-950 text-slate-200 border-b border-slate-800 px-4 py-2 text-xs">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-brand-amber"></span>
+        <span id="utm-welcome-text">Welcome from Social Media! Request a custom Chromadek board sign quote below.</span>
+      </div>
+      <button onclick="document.getElementById('utm-welcome-bar').classList.add('hidden')" class="text-slate-400 hover:text-white font-mono text-[11px]">Dismiss ×</button>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- STICKY NAVIGATION HEADER                                              -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-brand-dark/95 backdrop-blur-md border-b border-slate-800 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Custom Architectural SVG Logo Mark & Wordmark -->
+        <button onclick="navigateTo('home')" class="flex items-center gap-3.5 text-left group focus:outline-none">
+          <div class="relative w-11 h-11 rounded-xl bg-slate-900 border border-slate-700/80 flex items-center justify-center shadow-inner group-hover:border-brand-amber/60 transition-colors">
+            <svg class="w-7 h-7" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 7L17 4V26H33L28 31H12V7Z" fill="#334155"/>
+              <path d="M17 4L33 21V26H17V4Z" fill="#0284C7" fill-opacity="0.25"/>
+              <path d="M9 10H15V28H31V34H9V10Z" fill="#F8FAFC"/>
+              <rect x="9" y="10" width="6" height="4" fill="#F59E0B"/>
+              <rect x="27" y="28" width="4" height="6" fill="#38BDF8"/>
+            </svg>
+          </div>
+          <div>
+            <span class="block font-display font-extrabold text-lg sm:text-xl tracking-tight text-white leading-none">
+              LOXTON
+            </span>
+            <span class="block font-mono text-[10px] sm:text-[11px] tracking-[0.18em] text-brand-amber font-semibold mt-1 uppercase">
+              Signage & Branding
+            </span>
+          </div>
+        </button>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-1" aria-label="Main Navigation">
+          <button onclick="navigateTo('home')" data-nav="home" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium transition-colors text-white bg-slate-800">
+            Chromadek Showcase
+          </button>
+          <button onclick="navigateTo('portfolio')" data-nav="portfolio" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium transition-colors text-slate-300 hover:text-white hover:bg-slate-800/60">
+            Before & After
+          </button>
+          <button onclick="navigateTo('referrals')" data-nav="referrals" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium transition-colors text-slate-300 hover:text-white hover:bg-slate-800/60">
+            Referral Rewards
+          </button>
+          <button onclick="navigateTo('pop')" data-nav="pop" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium transition-colors text-slate-300 hover:text-white hover:bg-slate-800/60">
+            Upload POP
+          </button>
+          <button onclick="navigateTo('about')" data-nav="about" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium transition-colors text-slate-300 hover:text-white hover:bg-slate-800/60">
+            About & T&Cs
+          </button>
+        </nav>
+
+        <!-- Desktop CTA & Mobile Menu Toggle -->
+        <div class="flex items-center gap-2.5">
+          <a href="tel:+27609759061" class="hidden xl:flex items-center gap-2 text-xs font-mono text-slate-300 hover:text-brand-amber transition-colors mr-1">
+            <svg class="w-4 h-4 text-brand-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            060 975 9061
+          </a>
+
+          <button onclick="navigateTo('quote')" class="px-4 sm:px-5 py-2.5 rounded-xl bg-brand-amber hover:bg-brand-amberHover text-brand-dark font-display font-bold text-xs sm:text-sm tracking-wide transition-all shadow-lg shadow-amber-500/20 flex items-center gap-2">
+            <span>Request Quote</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </button>
+
+          <!-- Mobile Hamburger Button -->
+          <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl bg-slate-800 text-slate-200 hover:text-white focus:outline-none" aria-label="Toggle Menu">
+            <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-slate-900 border-b border-slate-800 px-4 pt-2 pb-5 space-y-1.5">
+      <button onclick="navigateTo('home'); toggleMobileMenu()" data-nav="home" class="nav-link-mobile w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-white bg-slate-800">Chromadek Showcase</button>
+      <button onclick="navigateTo('portfolio'); toggleMobileMenu()" data-nav="portfolio" class="nav-link-mobile w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-300 hover:bg-slate-800">Before & After Portfolio</button>
+      <button onclick="navigateTo('referrals'); toggleMobileMenu()" data-nav="referrals" class="nav-link-mobile w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-300 hover:bg-slate-800">Business Referral Rewards (5%–10%)</button>
+      <button onclick="navigateTo('pop'); toggleMobileMenu()" data-nav="pop" class="nav-link-mobile w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-300 hover:bg-slate-800">Upload Proof of Payment (POP)</button>
+      <button onclick="navigateTo('about'); toggleMobileMenu()" data-nav="about" class="nav-link-mobile w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-300 hover:bg-slate-800">About, Process & Terms</button>
+      <button onclick="navigateTo('quote'); toggleMobileMenu()" data-nav="quote" class="nav-link-mobile w-full text-left px-4 py-3 rounded-xl text-sm font-bold text-brand-amber bg-amber-500/10 border border-amber-500/20">Request a Quote →</button>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN MULTI-PAGE CONTENT CONTAINER                                     -->
+  <!-- ===================================================================== -->
+  <main class="flex-grow">
+
+    <!-- =================================================================== -->
+    <!-- VIEW 1: SINGLE FLAGSHIP SHOWCASE — CHROMADEK BOARD SIGNS           -->
+    <!-- =================================================================== -->
+    <section id="view-home" class="view-section">
+
+      <!-- Hero Section -->
+      <div class="relative bg-brand-dark arch-grid text-white overflow-hidden border-b border-slate-800">
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-brand-amber/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-1/4 w-80 h-80 bg-brand-cyan/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28 relative z-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+            <!-- Left Hero Copy -->
+            <div class="lg:col-span-7 space-y-6">
+              <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-slate-800/90 border border-slate-700 text-xs font-mono text-brand-cyan">
+                <span class="w-2 h-2 rounded-full bg-brand-amber animate-pulse"></span>
+                KEMPTON PARK & GAUTENG • CHROMADEK BOARD SIGN SPECIALISTS
+              </div>
+
+              <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.35rem] tracking-tight leading-[1.12] text-white">
+                Heavy-Duty Chromadek Board Signs <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-amber via-amber-300 to-brand-cyan">Built for Kempton Park & Gauteng.</span>
+              </h1>
+
+              <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+                Loxton Signage and Branding specializes exclusively in custom <strong>Chromadek board signs</strong>—combining <strong>UV-laminated outdoor durability</strong>, rigid <strong>square-tube steel framing</strong>, and <strong>free site surveys & mockups</strong> across Kempton Park and greater Gauteng.
+              </p>
+
+              <!-- Primary & Secondary Hero CTAs -->
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+                <button onclick="navigateTo('quote')" class="px-7 py-4 rounded-xl bg-brand-amber hover:bg-brand-amberHover text-brand-dark font-display font-bold text-sm sm:text-base tracking-wide transition-all shadow-xl shadow-amber-500/20 flex items-center justify-center gap-2.5">
+                  <span>Request a Quote</span>
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                </button>
+                <button onclick="navigateTo('portfolio')" class="px-7 py-4 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 text-white font-display font-semibold text-sm sm:text-base transition-all flex items-center justify-center gap-2">
+                  <span>See Before & After Work</span>
+                </button>
+              </div>
+
+              <!-- Quick Action Links -->
+              <div class="flex flex-wrap items-center gap-x-6 gap-y-2 pt-2 text-xs text-slate-400">
+                <button onclick="navigateTo('referrals')" class="hover:text-brand-amber transition-colors flex items-center gap-1.5">
+                  <span class="text-brand-amber font-bold">★</span> Refer a Business & Earn 5%–10% Off
+                </button>
+                <button onclick="navigateTo('pop')" class="hover:text-brand-cyan transition-colors flex items-center gap-1.5">
+                  <span class="text-brand-cyan font-bold">↑</span> Already Quoted? Send Proof of Payment
+                </button>
+              </div>
+
+              <!-- Core Highlights Strip -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-slate-800/80">
+                <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
+                  <div class="font-display font-bold text-sm text-brand-amber">UV-Laminated Outdoor Durability</div>
+                  <div class="text-xs text-slate-400 mt-1">Resists Gauteng sun, UV fade, and rain</div>
+                </div>
+                <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
+                  <div class="font-display font-bold text-sm text-brand-cyan">Square-Tube Steel Framing</div>
+                  <div class="text-xs text-slate-400 mt-1">Rigid structural backing for wind & span</div>
+                </div>
+                <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
+                  <div class="font-display font-bold text-sm text-white">Free Site Surveys & Mockups</div>
+                  <div class="text-xs text-slate-400 mt-1">Accurate measurements & visual proofs</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Chromadek Board Spec Visual Mockup -->
+            <div class="lg:col-span-5">
+              <div class="relative rounded-2xl bg-slate-900 border border-slate-700/80 p-5 sm:p-6 shadow-2xl led-glow-amber">
+                <div class="flex items-center justify-between border-b border-slate-800 pb-3.5 mb-5">
+                  <div class="flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-red-500/80"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400/80"></span>
+                  </div>
+                  <span class="font-mono text-[11px] text-slate-400">SPEC_DRAWING // CHROMADEK_BOARD</span>
+                </div>
+
+                <div class="rounded-xl bg-slate-950 border border-slate-800 p-4 overflow-hidden relative">
+                  <svg viewBox="0 0 420 250" class="w-full h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="420" height="250" rx="8" fill="#090D16"/>
+                    <line x1="0" y1="212" x2="420" y2="212" stroke="#1E293B" stroke-width="2"/>
+                    <!-- Outer Square-Tube Steel Frame -->
+                    <rect x="42" y="44" width="336" height="148" rx="4" fill="#1E293B" stroke="#F59E0B" stroke-width="3"/>
+                    <!-- Internal Bracing -->
+                    <line x1="154" y1="44" x2="154" y2="192" stroke="#475569" stroke-width="2"/>
+                    <line x1="266" y1="44" x2="266" y2="192" stroke="#475569" stroke-width="2"/>
+                    <line x1="42" y1="118" x2="378" y2="118" stroke="#475569" stroke-width="2"/>
+                    <!-- Chromadek Face Panel -->
+                    <rect x="52" y="54" width="316" height="128" rx="2" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+                    <rect x="74" y="84" width="175" height="24" rx="3" fill="#F8FAFC"/>
+                    <rect x="74" y="120" width="120" height="10" rx="2" fill="#F59E0B"/>
+                    <circle cx="318" cy="106" r="24" fill="#F59E0B" fill-opacity="0.18" stroke="#F59E0B" stroke-width="2"/>
+                    <text x="318" y="110" text-anchor="middle" fill="#F59E0B" font-family="monospace" font-size="9" font-weight="bold">UV LAM</text>
+                    <!-- Dimension Callouts -->
+                    <line x1="42" y1="26" x2="378" y2="26" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3 3"/>
+                    <text x="210" y="21" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="9">CUSTOM WIDTH & HEIGHT (2450x1225mm SHEET / CUSTOM)</text>
+                    <text x="210" y="234" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="9">GALVANIZED CHROMADEK + SQUARE-TUBE STEEL FRAME</text>
+                  </svg>
+                </div>
+
+                <div class="grid grid-cols-2 gap-2.5 mt-4">
+                  <div class="p-3 rounded-xl bg-slate-800/70 border border-slate-700/60">
+                    <div class="font-mono text-[10px] text-brand-amber uppercase">Surface Finish</div>
+                    <div class="text-xs font-semibold text-white mt-0.5">UV-Laminated Vinyl / Cut</div>
+                  </div>
+                  <div class="p-3 rounded-xl bg-slate-800/70 border border-slate-700/60">
+                    <div class="font-mono text-[10px] text-brand-cyan uppercase">Structural Backing</div>
+                    <div class="text-xs font-semibold text-white mt-0.5">Square-Tube Steel Frame</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Single Flagship Showcase: Chromadek Board Signs -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+        <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-10 shadow-sm space-y-10">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 border-b border-slate-100 pb-8">
+            <div class="max-w-3xl">
+              <span class="font-mono text-xs font-bold uppercase tracking-wider text-brand-amber">Flagship & Only Service</span>
+              <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 mt-1">Chromadek Board Signs</h2>
+              <p class="text-slate-600 text-sm sm:text-base mt-3 leading-relaxed">
+                Pre-painted galvanized steel Chromadek boards engineered for high visibility on commercial walls, industrial perimeters, retail fascias, and property sites across Kempton Park and Gauteng. Every order includes a <strong>free site survey & mockup</strong> prior to production.
+              </p>
+            </div>
+            <button onclick="navigateTo('quote')" class="px-6 py-3.5 rounded-xl bg-brand-amber hover:bg-brand-amberHover text-brand-dark font-display font-bold text-sm shrink-0 shadow-lg shadow-amber-500/20">
+              Request Chromadek Quote →
+            </button>
+          </div>
+
+          <!-- 3 Core Pillars of Our Chromadek Board Signs -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="rounded-2xl bg-slate-50 border border-slate-200 p-6 space-y-2.5">
+              <div class="font-mono text-xs font-bold text-brand-amber uppercase">01 // Weather & Sun Protection</div>
+              <h3 class="font-display font-bold text-lg text-slate-900">UV-Laminated Outdoor Durability</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Printed and cut graphics are protected with outdoor UV overlaminate over pre-painted galvanized Chromadek sheet to resist harsh Highveld sunlight, moisture, and everyday wear.
+              </p>
+            </div>
+
+            <div class="rounded-2xl bg-slate-50 border border-slate-200 p-6 space-y-2.5">
+              <div class="font-mono text-xs font-bold text-sky-600 uppercase">02 // Structural Rigidity</div>
+              <h3 class="font-display font-bold text-lg text-slate-900">Square-Tube Steel Framing</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Reinforced perimeter and cross-braced square-tube steel frames keep flat boards straight, rigid, and securely anchored to brick, plaster, steel cladding, or palisade/fence lines.
+              </p>
+            </div>
+
+            <div class="rounded-2xl bg-slate-50 border border-slate-200 p-6 space-y-2.5">
+              <div class="font-mono text-xs font-bold text-brand-amber uppercase">03 // Zero-Guesswork Planning</div>
+              <h3 class="font-display font-bold text-lg text-slate-900">Free Site Surveys & Mockups</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                We perform on-site measurements, assess wall/mounting conditions, and supply clear visual artwork mockups for sign-off before fabrication begins.
+              </p>
+            </div>
+          </div>
+
+          <!-- Technical Specifications Row -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-2 text-xs">
+            <div class="p-4 rounded-2xl border border-slate-200">
+              <div class="font-mono text-slate-400 uppercase text-[10px]">Sheet Material</div>
+              <div class="font-display font-bold text-sm text-slate-900 mt-1">Galvanized Chromadek</div>
+              <p class="text-slate-600 mt-1">Pre-painted steel sheet (standard 2450mm × 1225mm or custom cut sizes).</p>
+            </div>
+            <div class="p-4 rounded-2xl border border-slate-200">
+              <div class="font-mono text-slate-400 uppercase text-[10px]">Graphics Finish</div>
+              <div class="font-display font-bold text-sm text-slate-900 mt-1">UV-Laminated & Cut Vinyl</div>
+              <p class="text-slate-600 mt-1">Crisp full-colour UV-laminated prints and precision plotter-cut lettering.</p>
+            </div>
+            <div class="p-4 rounded-2xl border border-slate-200">
+              <div class="font-mono text-slate-400 uppercase text-[10px]">Framing Options</div>
+              <div class="font-display font-bold text-sm text-slate-900 mt-1">Square-Tube Steel Frame</div>
+              <p class="text-slate-600 mt-1">Welded/riveted square tubing frames, angle/batten mounts, or flush board mounts.</p>
+            </div>
+            <div class="p-4 rounded-2xl border border-slate-200">
+              <div class="font-mono text-slate-400 uppercase text-[10px]">Service Coverage</div>
+              <div class="font-display font-bold text-sm text-slate-900 mt-1">Kempton Park & Gauteng</div>
+              <p class="text-slate-600 mt-1">Free site surveys & mockups across Kempton Park, East Rand, JHB, Midrand & PTA.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Before & After Chromadek Installations Preview -->
+      <div class="bg-slate-900 text-white py-16 sm:py-20 border-y border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+            <div>
+              <span class="font-mono text-xs font-semibold uppercase tracking-wider text-brand-cyan">Before & After Transformations</span>
+              <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white mt-1">Chromadek Board Installations Across Gauteng</h2>
+            </div>
+            <button onclick="navigateTo('portfolio')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-sm font-display font-semibold text-white transition-colors">
+              <span>Explore Full Before & After Portfolio</span>
+              <span>→</span>
+            </button>
+          </div>
+
+          <div id="home-featured-projects" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Populated dynamically via JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Referral Program & Proof of Payment Quick Strip -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="bg-white rounded-3xl border border-slate-200 p-7 flex flex-col justify-between">
+            <div>
+              <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-900 font-mono text-[11px] font-bold">B2B REFERRAL REWARDS</span>
+              <h3 class="font-display font-extrabold text-xl text-slate-900 mt-3">Refer a Business, Get 5%–10% Off Your Next Sign</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Know a neighbouring shop, warehouse, or site manager in Kempton Park or Gauteng who needs Chromadek board signs? Once their order is signed and deposit clears, unlock <strong>5% to 10% off</strong> your next order.
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-100">
+              <button onclick="navigateTo('referrals')" class="text-sm font-display font-bold text-brand-amber hover:text-brand-amberHover transition-colors">
+                View Referral Terms & Register a Referral →
+              </button>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-3xl border border-slate-200 p-7 flex flex-col justify-between">
+            <div>
+              <span class="px-3 py-1 rounded-full bg-sky-100 text-sky-900 font-mono text-[11px] font-bold">FAST DEPOSIT DISPATCH</span>
+              <h3 class="font-display font-extrabold text-xl text-slate-900 mt-3">Submit Your Proof of Payment (POP)</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Approved your Chromadek proof and quote? Upload your bank EFT Proof of Payment PDF or screenshot online to notify our accounts and production desk immediately.
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-100">
+              <button onclick="navigateTo('pop')" class="text-sm font-display font-bold text-sky-600 hover:text-sky-700 transition-colors">
+                Go to Proof of Payment Portal →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Conversion Banner -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+        <div class="rounded-3xl bg-gradient-to-br from-brand-dark via-slate-900 to-slate-800 border border-slate-700 p-8 sm:p-12 lg:p-14 text-white relative overflow-hidden shadow-2xl">
+          <div class="absolute right-0 top-0 w-72 h-72 bg-brand-amber/15 rounded-full blur-3xl pointer-events-none"></div>
+          <div class="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+            <div class="max-w-2xl">
+              <span class="font-mono text-xs uppercase tracking-widest text-brand-amber font-semibold">Free Site Surveys & Mockups in Kempton Park & Gauteng</span>
+              <h2 class="font-display font-extrabold text-2xl sm:text-4xl mt-2 leading-tight">Need a Custom Chromadek Board Sign Quoted?</h2>
+              <p class="text-slate-300 text-sm sm:text-base mt-3 leading-relaxed">
+                Submit your board size, square-tube steel framing or mounting requirements, and site location for a tailored quotation.
+              </p>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-3.5 w-full lg:w-auto shrink-0">
+              <button onclick="navigateTo('quote')" class="px-7 py-4 rounded-xl bg-brand-amber hover:bg-brand-amberHover text-brand-dark font-display font-bold text-sm tracking-wide transition-all text-center shadow-lg shadow-amber-500/20">
+                Request a Quote →
+              </button>
+              <button onclick="openWhatsAppChat()" class="px-6 py-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-display font-bold text-sm tracking-wide transition-all flex items-center justify-center gap-2">
+                <span>Chat on WhatsApp</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =================================================================== -->
+    <!-- VIEW 2: BEFORE & AFTER CHROMADEK PORTFOLIO (`view-portfolio`)      -->
+    <!-- =================================================================== -->
+    <section id="view-portfolio" class="view-section hidden">
+      <div class="bg-brand-dark arch-grid text-white py-14 sm:py-16 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl">
+            <span class="font-mono text-xs uppercase tracking-widest text-brand-cyan font-semibold">Before & After Showcase</span>
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl mt-2">Chromadek Board Installations</h1>
+            <p class="text-slate-300 text-base sm:text-lg mt-3 leading-relaxed">
+              Toggle between <strong class="text-white">BEFORE</strong> and <strong class="text-brand-amber">AFTER</strong> views on any Chromadek board installation below, or click a project to compare side-by-side.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+          <!-- Populated dynamically via JS -->
+        </div>
+
+        <div class="mt-12 rounded-2xl bg-slate-900 text-slate-300 p-6 border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div class="text-xs sm:text-sm">
+            <span class="font-mono text-brand-amber font-bold uppercase block sm:inline mr-2">Portfolio Photo Ready:</span>
+            Each project card supports <code class="text-brand-cyan">beforeImg</code> and <code class="text-brand-cyan">afterImg</code> file paths in <code class="text-white">PORTFOLIO_DATA</code> inside <code class="text-white">script.js</code>.
+          </div>
+          <button onclick="navigateTo('quote')" class="px-4 py-2.5 rounded-xl bg-brand-amber text-brand-dark font-display font-bold text-xs shrink-0">
+            Request Free Mockup →
+          </button>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =================================================================== -->
+    <!-- VIEW 3: REFERRAL REWARDS PROGRAM PAGE (`view-referrals`)            -->
+    <!-- =================================================================== -->
+    <section id="view-referrals" class="view-section hidden">
+      <div class="bg-brand-dark arch-grid text-white py-14 sm:py-16 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl">
+            <span class="font-mono text-xs uppercase tracking-widest text-brand-amber font-semibold">Client & Partner Incentive</span>
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl mt-2">Business Referral Rewards (5%–10% Discount)</h1>
+            <p class="text-slate-300 text-base sm:text-lg mt-3 leading-relaxed">
+              Refer another business in Kempton Park or Gauteng for Chromadek board signs. Once their order is signed and deposit clears, your company unlocks a <strong class="text-brand-amber">5% to 10% discount</strong> on your next order.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+          <div class="lg:col-span-6 space-y-6">
+            <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 space-y-5">
+              <span class="font-mono text-xs uppercase tracking-wider text-brand-amber font-bold">How the Discount Tiers Work</span>
+              <h2 class="font-display font-extrabold text-2xl text-slate-900">Simple, Margin-Safe Rewards</h2>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+                  <div class="font-mono text-xs text-slate-500 uppercase">Tier 1 Referral</div>
+                  <div class="font-display font-extrabold text-3xl text-slate-900 mt-1">5% OFF</div>
+                  <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                    Earned when a referred business signs and pays the deposit on a standard Chromadek board order (up to R15,000 Excl. VAT).
+                  </p>
+                </div>
+
+                <div class="p-5 rounded-2xl bg-amber-50 border border-amber-200">
+                  <div class="font-mono text-xs text-amber-800 uppercase">Tier 2 Commercial Referral</div>
+                  <div class="font-display font-extrabold text-3xl text-brand-amberHover mt-1">10% OFF</div>
+                  <p class="text-xs text-slate-700 mt-2 leading-relaxed">
+                    Earned when a referred business signs and pays the deposit on a multi-board or steel-framed project (over R15,000 Excl. VAT).
+                  </p>
+                </div>
+              </div>
+
+              <div class="pt-2 space-y-3 text-xs sm:text-sm text-slate-600">
+                <h3 class="font-display font-bold text-slate-900 text-base">Program Terms & Conditions</h3>
+                <ul class="space-y-2">
+                  <li class="flex items-start gap-2"><span class="text-brand-amber font-bold">✓</span><span><strong>Triggered on Cleared Deposit:</strong> Reward credit is issued once the referred client signs the quotation and their deposit reflects in our bank account.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-brand-amber font-bold">✓</span><span><strong>Applied to Your Next Order:</strong> Redeemable as a 5% or 10% discount on Chromadek board fabrication & materials within 12 months.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-brand-amber font-bold">✓</span><span><strong>Fair Margin Guardrail:</strong> Applies to Chromadek signage fabrication/graphics and cannot be combined with other promotional discounts on the same invoice.</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+            <h2 class="font-display font-bold text-xl text-slate-900">Register a Business Referral</h2>
+            <p class="text-xs text-slate-500 mt-1">Submit your details and the business you are referring so we can link your 5%–10% reward when they sign.</p>
+
+            <form id="referral-form" onsubmit="handleReferralSubmit(event)" class="space-y-4 mt-5">
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+                <div class="font-mono text-[11px] font-bold text-slate-700 uppercase">Your Company Details (Referrer)</div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <input type="text" id="ref-your-name" required placeholder="Your Name *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:border-brand-amber" />
+                  <input type="text" id="ref-your-company" required placeholder="Your Company Name *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:border-brand-amber" />
+                  <input type="tel" id="ref-your-phone" required placeholder="Your WhatsApp / Phone *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:border-brand-amber" />
+                  <input type="email" id="ref-your-email" required placeholder="Your Email Address *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:border-brand-amber" />
+                </div>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-amber-50/50 border border-amber-200 space-y-3">
+                <div class="font-mono text-[11px] font-bold text-amber-900 uppercase">Referred Business Details</div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <input type="text" id="ref-lead-company" required placeholder="Referred Company Name *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:border-brand-amber" />
+                  <input type="text" id="ref-lead-contact" required placeholder="Contact Person at Business *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:border-brand-amber" />
+                  <input type="tel" id="ref-lead-phone" required placeholder="Referred Contact Phone *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:border-brand-amber" />
+                  <input type="text" id="ref-lead-service" placeholder="Board Size / Framing Needed" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:border-brand-amber" />
+                </div>
+              </div>
+
+              <button type="submit" class="w-full py-4 rounded-xl bg-brand-amber hover:bg-brand-amberHover text-brand-dark font-display font-extrabold text-sm tracking-wide transition-all shadow-lg shadow-amber-500/20">
+                Register Referral & Notify Loxton Signage →
+              </button>
+            </form>
+
+            <div id="referral-confirmation" class="hidden mt-5 p-5 rounded-2xl bg-emerald-50 border border-emerald-200 space-y-3">
+              <div class="font-display font-bold text-base text-slate-900">✓ Referral Ready to Send</div>
+              <p class="text-xs text-slate-600">Send this referral registration via WhatsApp or Email so our team logs your company for the 5%–10% discount:</p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <button onclick="sendReferralWhatsApp()" class="py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-display font-bold text-xs">Send via WhatsApp →</button>
+                <button onclick="sendReferralEmail()" class="py-3 px-4 rounded-xl bg-brand-dark hover:bg-slate-800 text-white font-display font-bold text-xs">Send via Email →</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =================================================================== -->
+    <!-- VIEW 4: PROOF OF PAYMENT (POP) UPLOAD PORTAL (`view-pop`)           -->
+    <!-- =================================================================== -->
+    <section id="view-pop" class="view-section hidden">
+      <div class="bg-brand-dark arch-grid text-white py-14 sm:py-16 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl">
+            <span class="font-mono text-xs uppercase tracking-widest text-brand-cyan font-semibold">Accounts & Production Dispatch</span>
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl mt-2">Submit Proof of Payment (POP)</h1>
+            <p class="text-slate-300 text-base sm:text-lg mt-3 leading-relaxed">
+              Attach your bank EFT Proof of Payment PDF or image along with your Quote/Invoice reference number so our accounts desk receives it at <strong class="text-white">info@loxtonsignageandbranding.com</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+          <div class="lg:col-span-7 bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+            <h2 class="font-display font-bold text-xl text-slate-900">Proof of Payment Submission Form</h2>
+            <p class="text-xs text-slate-500 mt-1">Chromadek sheet and UV vinyl production are scheduled once your deposit reflects in our bank account.</p>
+
+            <form id="pop-form" onsubmit="handlePopSubmit(event)" class="space-y-4 mt-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="pop-ref" class="block text-xs font-semibold text-slate-700 mb-1.5">Quote or Invoice Reference *</label>
+                  <input type="text" id="pop-ref" required placeholder="e.g. LX-2026-418 or INV-104" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm font-mono focus:outline-none focus:border-brand-amber" />
+                </div>
+                <div>
+                  <label for="pop-amount" class="block text-xs font-semibold text-slate-700 mb-1.5">Amount Paid (ZAR) *</label>
+                  <input type="text" id="pop-amount" required placeholder="e.g. R 4,500.00" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm font-mono focus:outline-none focus:border-brand-amber" />
+                </div>
+                <div>
+                  <label for="pop-client" class="block text-xs font-semibold text-slate-700 mb-1.5">Client / Company Name *</label>
+                  <input type="text" id="pop-client" required placeholder="Acme Logistics (Pty) Ltd" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brand-amber" />
+                </div>
+                <div>
+                  <label for="pop-email" class="block text-xs font-semibold text-slate-700 mb-1.5">Your Email Address *</label>
+                  <input type="email" id="pop-email" required placeholder="accounts@company.co.za" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brand-amber" />
+                </div>
+              </div>
+
+              <div>
+                <label for="pop-file" class="block text-xs font-semibold text-slate-700 mb-1.5">Attach Bank Proof of Payment (PDF, JPG, PNG) *</label>
+                <input type="file" id="pop-file" accept=".pdf,.jpg,.jpeg,.png" required class="w-full px-4 py-3 rounded-xl border border-dashed border-slate-300 text-xs text-slate-600 bg-slate-50 file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-brand-dark file:text-white hover:file:bg-slate-800" />
+                <p id="pop-file-status" class="text-[11px] text-slate-500 mt-1.5">Accepted formats: Bank PDF confirmation or screenshot (Max 10MB).</p>
+              </div>
+
+              <button type="submit" id="pop-submit-btn" class="w-full py-4 rounded-xl bg-brand-amber hover:bg-brand-amberHover text-brand-dark font-display font-extrabold text-sm tracking-wide transition-all shadow-lg shadow-amber-500/20">
+                Submit Proof of Payment to info@loxtonsignageandbranding.com →
+              </button>
+            </form>
+
+            <div id="pop-confirmation" class="hidden mt-5 p-5 rounded-2xl bg-emerald-50 border border-emerald-200 space-y-3">
+              <div class="font-display font-bold text-base text-slate-900" id="pop-conf-title">✓ Proof of Payment Logged</div>
+              <p class="text-xs text-slate-600 leading-relaxed" id="pop-conf-desc">
+                Your payment notice has been formatted for <strong>info@loxtonsignageandbranding.com</strong>. Click below to dispatch via your email client (with your PDF attached) or notify us instantly on WhatsApp:
+              </p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <button onclick="sendPopViaEmail()" class="py-3 px-4 rounded-xl bg-brand-dark hover:bg-slate-800 text-white font-display font-bold text-xs">
+                  Open Email to Attach & Send →
+                </button>
+                <button onclick="sendPopViaWhatsApp()" class="py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-display font-bold text-xs">
+                  Notify via WhatsApp →
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 space-y-6">
+            <div class="bg-brand-dark text-white rounded-3xl border border-slate-800 p-6 sm:p-8 space-y-5">
+              <span class="font-mono text-xs uppercase tracking-wider text-brand-amber">Payment & Production Policy</span>
+              <h3 class="font-display font-bold text-xl">How Deposit Verification Works</h3>
+              <ul class="space-y-3 text-xs sm:text-sm text-slate-300">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-amber font-bold mt-0.5">01.</span>
+                  <span>Use your <strong>Quote or Invoice Reference</strong> as your EFT beneficiary reference so we can match your payment immediately.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-amber font-bold mt-0.5">02.</span>
+                  <span>Upload your bank POP here or send it directly from your banking app to <span class="text-brand-cyan font-mono">info@loxtonsignageandbranding.com</span>.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-amber font-bold mt-0.5">03.</span>
+                  <span><strong>Cleared Funds Rule:</strong> Artwork and steel/Chromadek preparation proceed upon POP, with full fabrication/printing starting as soon as funds clear.</span>
+                </li>
+              </ul>
+
+              <div class="pt-4 border-t border-slate-800 text-xs text-slate-400">
+                <strong class="text-white block mb-1">Admin Automation Tip (For Site Owner):</strong>
+                Paste your Formspree or Web3Forms endpoint URL into <code class="text-brand-cyan">POP_WEBHOOK_URL</code> inside <code class="text-white">script.js</code> to receive uploaded files directly.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =================================================================== -->
+    <!-- VIEW 5: ABOUT, TURNKEY PROCESS & TERMS & CONDITIONS (`view-about`)  -->
+    <!-- =================================================================== -->
+    <section id="view-about" class="view-section hidden">
+      <div class="bg-brand-dark arch-grid text-white py-14 sm:py-16 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl">
+            <span class="font-mono text-xs uppercase tracking-widest text-brand-amber font-semibold">About Loxton Signage & Branding</span>
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl mt-2">Focused Chromadek Craftsmanship in Kempton Park & Gauteng.</h1>
+            <p class="text-slate-300 text-base sm:text-lg mt-3 leading-relaxed">
+              We dedicate our workflow to high-durability Chromadek board signs—handling free site surveys, scaled visual mockups, UV-laminated graphics, square-tube steel framing, and installation.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 space-y-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <div class="lg:col-span-6 space-y-5">
+            <span class="font-mono text-xs uppercase tracking-wider text-brand-amber font-bold">Who We Are</span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900">Dedicated Chromadek Board Sign Specialists</h2>
+            <p class="text-slate-600 leading-relaxed">
+              <strong>Loxton Signage and Branding</strong> serves retail storefronts, industrial warehouses, complexes, and commercial sites across Kempton Park and greater Gauteng with dependable Chromadek board signage.
+            </p>
+            <p class="text-slate-600 leading-relaxed">
+              By focusing on one core product, we maintain consistent material standards: UV-laminated outdoor durability, sturdy square-tube steel framing where required, and free site surveys and mockups before you commit to production.
+            </p>
+
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 mt-6 space-y-3.5">
+              <h3 class="font-display font-bold text-base text-slate-900">Our Chromadek Standards</h3>
+              <ul class="space-y-2.5 text-sm text-slate-700">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-amber font-bold mt-0.5">✓</span>
+                  <span><strong>UV-Laminated Outdoor Durability:</strong> Weather-protected graphics built to withstand Gauteng sun and rain.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-amber font-bold mt-0.5">✓</span>
+                  <span><strong>Square-Tube Steel Framing:</strong> Structural steel framing options for rigid mounting and wind resistance.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-amber font-bold mt-0.5">✓</span>
+                  <span><strong>Free Site Surveys & Mockups:</strong> On-site measurements and visual mockups across Kempton Park & Gauteng.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-amber font-bold mt-0.5">✓</span>
+                  <span><strong>Clean On-Site Installation:</strong> Secure anchoring to brick, plaster, steel cladding, or perimeter fencing.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 4-Step Process -->
+          <div class="lg:col-span-6 space-y-5">
+            <span class="font-mono text-xs uppercase tracking-wider text-sky-600 font-bold">How We Work</span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900">4-Step Chromadek Delivery Process</h2>
+
+            <div class="space-y-4">
+              <div class="bg-white rounded-2xl border border-slate-200 p-5 flex gap-4">
+                <div class="w-10 h-10 rounded-xl bg-brand-dark text-brand-amber font-mono font-bold text-sm flex items-center justify-center shrink-0">01</div>
+                <div>
+                  <h3 class="font-display font-bold text-base text-slate-900">Free Site Survey & Measurements</h3>
+                  <p class="text-sm text-slate-600 mt-1">We measure exact board dimensions, inspect the wall or mounting surface, and check access requirements.</p>
+                </div>
+              </div>
+
+              <div class="bg-white rounded-2xl border border-slate-200 p-5 flex gap-4">
+                <div class="w-10 h-10 rounded-xl bg-brand-dark text-brand-cyan font-mono font-bold text-sm flex items-center justify-center shrink-0">02</div>
+                <div>
+                  <h3 class="font-display font-bold text-base text-slate-900">Free Visual Mockup & Quotation</h3>
+                  <p class="text-sm text-slate-600 mt-1">You review a clear layout mockup and framing/mounting specification before production starts.</p>
+                </div>
+              </div>
+
+              <div class="bg-white rounded-2xl border border-slate-200 p-5 flex gap-4">
+                <div class="w-10 h-10 rounded-xl bg-brand-dark text-brand-amber font-mono font-bold text-sm flex items-center justify-center shrink-0">03</div>
+                <div>
+                  <h3 class="font-display font-bold text-base text-slate-900">Chromadek Prep, UV Print & Steel Framing</h3>
+                  <p class="text-sm text-slate-600 mt-1">Boards are prepped, UV-laminated vinyl graphics are applied cleanly, and square-tube steel frames are built to spec.</p>
+                </div>
+              </div>
+
+              <div class="bg-white rounded-2xl border border-slate-200 p-5 flex gap-4">
+                <div class="w-10 h-10 rounded-xl bg-brand-dark text-brand-cyan font-mono font-bold text-sm flex items-center justify-center shrink-0">04</div>
+                <div>
+                  <h3 class="font-display font-bold text-base text-slate-900">On-Site Installation & Handover</h3>
+                  <p class="text-sm text-slate-600 mt-1">Your Chromadek board sign is leveled, fastened securely on site, cleaned down, and signed off.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-3">
+              <button onclick="navigateTo('quote')" class="w-full sm:w-auto px-7 py-4 rounded-xl bg-brand-amber hover:bg-brand-amberHover text-brand-dark font-display font-bold text-sm transition-all shadow-lg shadow-amber-500/20">
+                Request a Chromadek Quote →
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Standard Terms & Conditions Summary -->
+        <div id="terms-section" class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-10 shadow-sm space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-4">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider text-brand-amber font-bold">Commercial Terms Summary</span>
+              <h2 class="font-display font-extrabold text-2xl text-slate-900 mt-1">Standard Terms & Conditions</h2>
+            </div>
+            <span class="font-mono text-xs text-slate-400">LOXTON SIGNAGE & BRANDING</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-slate-600 leading-relaxed">
+            <div class="space-y-2">
+              <h3 class="font-display font-bold text-slate-900">1. Quotations, Deposits & Payment</h3>
+              <p>
+                All quoted prices are valid for 14 days and exclude 15% VAT unless stated otherwise. Production and material procurement commence upon written quote/artwork approval and receipt of the required deposit as cleared funds in our business bank account.
+              </p>
+            </div>
+
+            <div class="space-y-2">
+              <h3 class="font-display font-bold text-slate-900">2. Artwork Sign-Off & Site Access</h3>
+              <p>
+                Clients must verify spelling, board dimensions, framing details, and colours on final proofs prior to manufacturing. Clear, safe access to installation surfaces must be provided on the scheduled installation date.
+              </p>
+            </div>
+
+            <div class="md:col-span-2 p-5 rounded-2xl bg-amber-50/70 border border-amber-200 space-y-2">
+              <div class="flex items-center justify-between">
+                <h3 class="font-display font-bold text-slate-900">3. Portfolio & Promotional Use (Before & After Photography)</h3>
+                <button onclick="copyTcsClause()" class="px-3 py-1 rounded-lg bg-brand-dark text-white font-mono text-[11px] hover:bg-slate-800 transition-colors">
+                  Copy Clause for Your T&C Doc
+                </button>
+              </div>
+              <p id="tcs-photo-clause" class="text-slate-700">
+                Unless explicitly agreed otherwise in writing prior to installation, the Client grants Loxton Signage and Branding permission to capture photographs and video of the work before, during, and after installation (including Chromadek board signage and site context) and to publish such images on the Company's website, portfolio, and social media channels for marketing and promotional purposes, subject to reasonable redaction of sensitive personal or security details.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =================================================================== -->
+    <!-- VIEW 6: STRICTLY REQUEST A QUOTE (BOARD SIZE & FRAMING FIELDS)    -->
+    <!-- =================================================================== -->
+    <section id="view-quote" class="view-section hidden">
+      <div class="bg-brand-dark arch-grid text-white py-14 sm:py-16 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl">
+            <span class="font-mono text-xs uppercase tracking-widest text-brand-amber font-semibold">Chromadek Board Signs Quote Request</span>
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl mt-2">Request a Chromadek Board Quote</h1>
+            <p class="text-slate-300 text-base sm:text-lg mt-3 leading-relaxed">
+              Enter your required board dimensions, square-tube steel framing or mounting preference, and site details across Kempton Park & Gauteng. Includes a <strong>free site survey & mockup</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+          <!-- Left: Quote Request Form with Board Size & Framing Fields (7 cols) -->
+          <div class="lg:col-span-7 bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+            <form id="quote-form" onsubmit="handleQuoteSubmit(event)" class="space-y-6">
+
+              <!-- Step 1: Board Size (Dimensions) -->
+              <div>
+                <h2 class="font-display font-bold text-xl text-slate-900">1. Chromadek Board Size & Quantity</h2>
+                <p class="text-xs text-slate-500 mt-1">Provide your approximate or exact board dimensions (standard sheet is 2450mm × 1225mm, or custom sizes).</p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-4">
+                  <div>
+                    <label for="q-width-mm" class="block text-xs font-semibold text-slate-700 mb-1.5">Board Width (mm) *</label>
+                    <input type="number" id="q-width-mm" placeholder="e.g. 2450" min="100" step="50" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm font-mono font-semibold text-slate-900 focus:outline-none focus:border-brand-amber focus:ring-2 focus:ring-amber-500/20" />
+                  </div>
+                  <div>
+                    <label for="q-height-mm" class="block text-xs font-semibold text-slate-700 mb-1.5">Board Height (mm) *</label>
+                    <input type="number" id="q-height-mm" placeholder="e.g. 1225" min="100" step="50" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm font-mono font-semibold text-slate-900 focus:outline-none focus:border-brand-amber focus:ring-2 focus:ring-amber-500/20" />
+                  </div>
+                  <div>
+                    <label for="q-quantity" class="block text-xs font-semibold text-slate-700 mb-1.5">Number of Boards *</label>
+                    <input type="number" id="q-quantity" value="1" min="1" max="500" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm font-mono font-semibold text-slate-900 focus:outline-none focus:border-brand-amber focus:ring-2 focus:ring-amber-500/20" />
+                  </div>
+                </div>
+              </div>
+
+              <hr class="border-slate-100" />
+
+              <!-- Step 2: Framing & Mounting Requirements -->
+              <div>
+                <h2 class="font-display font-bold text-xl text-slate-900">2. Framing & Mounting Specification</h2>
+                <p class="text-xs text-slate-500 mt-1">Select how you want the Chromadek board framed, finished, and installed.</p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+                  <div>
+                    <label for="q-framing" class="block text-xs font-semibold text-slate-700 mb-1.5">Framing Option *</label>
+                    <select id="q-framing" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm font-semibold text-slate-900 bg-white focus:outline-none focus:border-brand-amber focus:ring-2 focus:ring-amber-500/20">
+                      <option value="Square-Tube Steel Frame (Perimeter + Bracing)">Square-Tube Steel Frame (Perimeter + Bracing)</option>
+                      <option value="Square-Tube Steel Frame (Perimeter Only)">Square-Tube Steel Frame (Perimeter Only)</option>
+                      <option value="Unframed Chromadek Board (Direct Mount)">Unframed Chromadek Board (Direct Mount)</option>
+                      <option value="Unsure — Recommend During Free Site Survey">Unsure — Recommend During Free Site Survey</option>
+                    </select>
+                  </div>
+
+                  <div>
+                    <label for="q-mounting" class="block text-xs font-semibold text-slate-700 mb-1.5">Mounting / Installation Type *</label>
+                    <select id="q-mounting" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm font-semibold text-slate-900 bg-white focus:outline-none focus:border-brand-amber focus:ring-2 focus:ring-amber-500/20">
+                      <option value="Wall Mounted (Brick / Plaster)">Wall Mounted (Brick / Plaster)</option>
+                      <option value="Cladding / Steel Structure Mounted">Cladding / Steel Structure Mounted</option>
+                      <option value="Fence / Perimeter Mounted">Fence / Perimeter Mounted</option>
+                      <option value="Supply Only (No Installation)">Supply Only (No Installation)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="mt-4">
+                  <label for="q-notes" class="block text-xs font-semibold text-slate-700 mb-1.5">Artwork, UV Lamination & Site Notes</label>
+                  <textarea id="q-notes" rows="3" placeholder="Share wording/logo notes, whether you need a free site survey & mockup, wall height, or deadline..." class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brand-amber focus:ring-2 focus:ring-amber-500/20"></textarea>
+                </div>
+              </div>
+
+              <hr class="border-slate-100" />
+
+              <!-- Step 3: Contact Details -->
+              <div>
+                <h2 class="font-display font-bold text-xl text-slate-900">3. Your Contact Details</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+                  <div>
+                    <label for="q-name" class="block text-xs font-semibold text-slate-700 mb-1.5">Full Name *</label>
+                    <input type="text" id="q-name" required placeholder="John Smith" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brand-amber focus:ring-2 focus:ring-amber-500/20" />
+                  </div>
+                  <div>
+                    <label for="q-company" class="block text-xs font-semibold text-slate-700 mb-1.5">Company / Business Name</label>
+                    <input type="text" id="q-company" placeholder="Acme Logistics (Pty) Ltd" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brand-amber focus:ring-2 focus:ring-amber-500/20" />
+                  </div>
+                  <div>
+                    <label for="q-phone" class="block text-xs font-semibold text-slate-700 mb-1.5">Phone / WhatsApp Number *</label>
+                    <input type="tel" id="q-phone" required placeholder="060 975 9061" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brand-amber focus:ring-2 focus:ring-amber-500/20" />
+                  </div>
+                  <div>
+                    <label for="q-email" class="block text-xs font-semibold text-slate-700 mb-1.5">Email Address *</label>
+                    <input type="email" id="q-email" required placeholder="john@company.co.za" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brand-amber focus:ring-2 focus:ring-amber-500/20" />
+                  </div>
+                  <div>
+                    <label for="q-location" class="block text-xs font-semibold text-slate-700 mb-1.5">Site Suburb / Area in Gauteng *</label>
+                    <input type="text" id="q-location" required placeholder="e.g. Kempton Park, Spartan, Isando, Jet Park" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brand-amber focus:ring-2 focus:ring-amber-500/20" />
+                  </div>
+                  <div>
+                    <label for="q-referred-by" class="block text-xs font-semibold text-slate-700 mb-1.5">Referred By / How Did You Find Us?</label>
+                    <input type="text" id="q-referred-by" placeholder="Company name (for 5%–10% referral) or social source" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brand-amber focus:ring-2 focus:ring-amber-500/20" />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Validation Error Message Box -->
+              <div id="quote-error-box" class="hidden p-3.5 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-medium"></div>
+
+              <button type="submit" class="w-full py-4 rounded-xl bg-brand-amber hover:bg-brand-amberHover text-brand-dark font-display font-extrabold text-sm sm:text-base tracking-wide transition-all shadow-lg shadow-amber-500/20">
+                Submit Quote Request
+              </button>
+            </form>
+
+            <!-- Quote Request Summary & Dispatch -->
+            <div id="quote-confirmation" class="hidden space-y-5">
+              <div class="p-5 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0 font-bold text-lg">✓</div>
+                <div>
+                  <span class="font-mono text-xs text-emerald-700 font-bold" id="conf-ref">REF: LX-2026-000</span>
+                  <h3 class="font-display font-bold text-lg text-slate-900 mt-0.5">Chromadek Quote Request Prepared</h3>
+                  <p class="text-xs sm:text-sm text-slate-600 mt-1">Send your Chromadek board specifications directly via WhatsApp or Email so we can prepare your quote, free mockup, and site survey.</p>
+                </div>
+              </div>
+
+              <div class="rounded-2xl bg-slate-50 border border-slate-200 p-5 space-y-3 text-sm" id="conf-summary-details">
+                <!-- Populated dynamically -->
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <button onclick="sendQuoteViaWhatsApp()" class="py-3.5 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-display font-bold text-xs sm:text-sm text-center transition-colors">
+                  Send via WhatsApp Now →
+                </button>
+                <button onclick="sendQuoteViaEmail()" class="py-3.5 px-5 rounded-xl bg-brand-amber hover:bg-brand-amberHover text-brand-dark font-display font-bold text-xs sm:text-sm text-center transition-colors">
+                  Send via Email Now →
+                </button>
+              </div>
+              <button onclick="resetQuoteForm()" class="w-full py-3 px-5 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 font-display font-semibold text-xs sm:text-sm transition-colors">
+                Edit Board Size or Framing Details
+              </button>
+            </div>
+
+          </div>
+
+          <!-- Right: Direct Contact & Service Area Card (5 cols) -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="bg-brand-dark text-white rounded-3xl border border-slate-800 p-6 sm:p-8 shadow-xl space-y-6">
+              <div>
+                <span class="font-mono text-xs uppercase tracking-wider text-brand-cyan">Direct Contact</span>
+                <h3 class="font-display font-bold text-2xl mt-1">Loxton Signage & Branding</h3>
+                <p class="text-slate-400 text-sm mt-1.5">Speak directly with us regarding Chromadek board dimensions, square-tube steel framing, and site surveys.</p>
+              </div>
+
+              <div class="space-y-4 text-sm">
+                <div class="flex items-start gap-3.5">
+                  <div class="w-9 h-9 rounded-xl bg-slate-800 text-brand-amber flex items-center justify-center shrink-0">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                  </div>
+                  <div>
+                    <div class="text-xs font-mono text-slate-400">TELEPHONE</div>
+                    <a href="tel:+27609759061" class="font-semibold text-white hover:text-brand-amber transition-colors">060 975 9061</a>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5">
+                  <div class="w-9 h-9 rounded-xl bg-slate-800 text-emerald-400 flex items-center justify-center shrink-0">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                  </div>
+                  <div>
+                    <div class="text-xs font-mono text-slate-400">WHATSAPP QUOTES</div>
+                    <button onclick="openWhatsAppChat()" class="font-semibold text-white hover:text-emerald-400 transition-colors">060 975 9061</button>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5">
+                  <div class="w-9 h-9 rounded-xl bg-slate-800 text-brand-cyan flex items-center justify-center shrink-0">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                  </div>
+                  <div>
+                    <div class="text-xs font-mono text-slate-400">EMAIL & ARTWORK</div>
+                    <a href="mailto:info@loxtonsignageandbranding.com" class="font-semibold text-white hover:text-brand-cyan transition-colors break-all">info@loxtonsignageandbranding.com</a>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5">
+                  <div class="w-9 h-9 rounded-xl bg-slate-800 text-brand-amber flex items-center justify-center shrink-0">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                  </div>
+                  <div>
+                    <div class="text-xs font-mono text-slate-400">BASE & SERVICE HUB</div>
+                    <div class="font-semibold text-white">Kempton Park, Gauteng</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-4 border-t border-slate-800">
+                <div class="text-xs font-mono text-slate-400 mb-2">OPERATING HOURS</div>
+                <div class="flex justify-between text-xs text-slate-300">
+                  <span>Monday – Friday</span>
+                  <span class="font-mono text-white">07:30 – 17:00</span>
+                </div>
+                <div class="flex justify-between text-xs text-slate-400 mt-1">
+                  <span>Saturday (Site Surveys by Appt)</span>
+                  <span class="font-mono">08:00 – 13:00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-3xl border border-slate-200 p-6">
+              <h4 class="font-display font-bold text-base text-slate-900">Kempton Park & Gauteng Coverage</h4>
+              <p class="text-xs text-slate-500 mt-1">Free site surveys & mockups across Kempton Park and greater Gauteng:</p>
+              <div class="flex flex-wrap gap-2 mt-3.5">
+                <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Kempton Park</span>
+                <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Spartan & Isando</span>
+                <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Pomona & Birch Acres</span>
+                <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Jet Park & Longmeadow</span>
+                <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Johannesburg & Midrand</span>
+                <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Pretoria & East Rand</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ===================================================================== -->
+  <!-- PROJECT SPECIFICATION & SIDE-BY-SIDE BEFORE/AFTER MODAL               -->
+  <!-- ===================================================================== -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl border border-slate-200 animate-[fadeSlideIn_0.2s_ease-out] max-h-[92vh] overflow-y-auto">
+      <div id="modal-visual-header" class="bg-brand-dark relative p-6 flex flex-col justify-between">
+        <!-- Populated dynamically -->
+      </div>
+      <div class="p-6 sm:p-8 space-y-5">
+        <div id="modal-body-content">
+          <!-- Populated dynamically -->
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3 pt-2 border-t border-slate-100">
+          <button id="modal-quote-btn" class="flex-1 py-3.5 px-5 rounded-xl bg-brand-amber hover:bg-brand-amberHover text-brand-dark font-display font-bold text-sm text-center transition-colors">
+            Request Chromadek Quote →
+          </button>
+          <button onclick="closeProjectModal()" class="py-3.5 px-5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-display font-semibold text-sm transition-colors">
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ===================================================================== -->
+  <!-- FLOATING WHATSAPP QUICK-CHAT WIDGET                                   -->
+  <!-- ===================================================================== -->
+  <div class="fixed bottom-5 right-5 z-40">
+    <button onclick="openWhatsAppChat()" aria-label="Chat with Loxton Signage on WhatsApp" class="group flex items-center gap-3 bg-emerald-600 hover:bg-emerald-500 text-white pl-4 pr-5 py-3.5 rounded-full shadow-2xl shadow-emerald-950/40 transition-all hover:scale-105">
+      <svg class="w-6 h-6 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+      <span class="font-display font-bold text-xs sm:text-sm tracking-wide">WhatsApp Quote</span>
+    </button>
+  </div>
+
+
+  <!-- ===================================================================== -->
+  <!-- SITE FOOTER                                                           -->
+  <!-- ===================================================================== -->
+  <footer class="bg-brand-dark text-slate-400 border-t border-slate-800 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+        <!-- Brand Column & Social Links -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-lg bg-slate-900 border border-slate-700 flex items-center justify-center">
+              <svg class="w-5 h-5" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 10H15V28H31V34H9V10Z" fill="#F8FAFC"/>
+                <rect x="9" y="10" width="6" height="4" fill="#F59E0B"/>
+                <rect x="27" y="28" width="4" height="6" fill="#38BDF8"/>
+              </svg>
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-white text-base leading-none">LOXTON</div>
+              <div class="font-mono text-[10px] tracking-widest text-brand-amber mt-0.5">SIGNAGE & BRANDING</div>
+            </div>
+          </div>
+          <p class="text-xs leading-relaxed text-slate-400">
+            Dedicated Chromadek board signs with UV-laminated outdoor durability, square-tube steel framing, and free site surveys & mockups across Kempton Park & Gauteng.
+          </p>
+          <div class="flex items-center gap-2 pt-1">
+            <a href="https://www.facebook.com" target="_blank" rel="noopener" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs text-slate-200 transition-colors">Facebook</a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs text-slate-200 transition-colors">Instagram</a>
+            <a href="https://www.tiktok.com" target="_blank" rel="noopener" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs text-slate-200 transition-colors">TikTok</a>
+          </div>
+        </div>
+
+        <!-- Quick Navigation -->
+        <div>
+          <h4 class="font-display font-bold text-white text-sm mb-4">Navigation</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><button onclick="navigateTo('home')" class="hover:text-brand-amber transition-colors">Chromadek Showcase</button></li>
+            <li><button onclick="navigateTo('portfolio')" class="hover:text-brand-amber transition-colors">Before & After Portfolio</button></li>
+            <li><button onclick="navigateTo('referrals')" class="hover:text-brand-amber transition-colors">Business Referral Rewards (5%–10%)</button></li>
+            <li><button onclick="navigateTo('pop')" class="hover:text-brand-amber transition-colors">Upload Proof of Payment (POP)</button></li>
+            <li><button onclick="navigateTo('about')" class="hover:text-brand-amber transition-colors">About, Process & T&Cs</button></li>
+            <li><button onclick="navigateTo('quote')" class="hover:text-brand-amber transition-colors">Request a Quote</button></li>
+          </ul>
+        </div>
+
+        <!-- Service Focus -->
+        <div>
+          <h4 class="font-display font-bold text-white text-sm mb-4">Chromadek Board Signs</h4>
+          <ul class="space-y-2 text-xs">
+            <li><button onclick="navigateTo('quote')" class="hover:text-white transition-colors">UV-Laminated Outdoor Boards</button></li>
+            <li><button onclick="navigateTo('quote')" class="hover:text-white transition-colors">Square-Tube Steel Framed Boards</button></li>
+            <li><button onclick="navigateTo('quote')" class="hover:text-white transition-colors">Free Site Surveys & Mockups</button></li>
+            <li><button onclick="navigateTo('quote')" class="hover:text-white transition-colors">Kempton Park & Gauteng Installs</button></li>
+          </ul>
+        </div>
+
+        <!-- Contact Details -->
+        <div>
+          <h4 class="font-display font-bold text-white text-sm mb-4">Contact</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li>Tel: <a href="tel:+27609759061" class="text-slate-200 hover:text-brand-amber transition-colors">060 975 9061</a></li>
+            <li>WhatsApp: <button onclick="openWhatsAppChat()" class="text-slate-200 hover:text-emerald-400 transition-colors">060 975 9061</button></li>
+            <li>Email: <a href="mailto:info@loxtonsignageandbranding.com" class="text-slate-200 hover:text-brand-cyan transition-colors break-all">info@loxtonsignageandbranding.com</a></li>
+            <li>Area: <span class="text-slate-200">Kempton Park & Gauteng</span></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="border-t border-slate-800/80 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+        <p>© 2026 Loxton Signage and Branding. All rights reserved.</p>
+        <p class="font-mono text-[11px]">CHROMADEK BOARD SIGNS • KEMPTON PARK & GAUTENG</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
